@@ -1,0 +1,65 @@
+add_newline = false
+format = "$shell$username@$hostname$cmd_duration$status $directory$git_branch$git_status$nix_shell$character "
+scan_timeout = 10
+
+[character]
+format = "[ ->](bold green)"
+success_symbol = "[==>](bold green)"
+
+[directory]
+format = "[$path]($style)"
+truncate_to_repo = true
+truncation_length = 0
+
+[git_branch]
+disabled = false
+format = "[ ($branch)]($style)"
+style = "bold purple"
+
+[git_status]
+ahead = " ->"
+behind = " <-"
+conflicted = " X"
+deleted = " d"
+disabled = false
+diverged = " <-x->"
+format = "[$all_status$ahead_behind]($style)"
+modified = " m"
+renamed = " r"
+staged = " +"
+style = "bold red"
+untracked = " ?"
+up_to_date = ""
+
+[hostname]
+disabled = false
+format = "[$ssh_symbol$hostname]($style)"
+ssh_only = false
+ssh_symbol = "_ssh_"
+trim_at = ""
+
+[username]
+disabled = false
+format = "[$user]($style)"
+show_always = true
+style_root = "red bold"
+style_user = "white bold"
+
+[cmd_duration]
+min_time = 0
+format = '[ $duration](bold yellow)'
+
+[nix_shell]
+format = " $symbol"
+symbol = "❄️"
+
+[shell]
+format = "[$indicator ](gray)"
+bash_indicator = "b"
+zsh_indicator = "z"
+fish_indicator = "f"
+disabled = false
+
+[status]
+format = "[ $status](red)"
+disabled = false

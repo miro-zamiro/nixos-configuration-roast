@@ -1,0 +1,4 @@
+{ confgi, ... }:
+{
+  networking.hostName = "kaktus";
+}
